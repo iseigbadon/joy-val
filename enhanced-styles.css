@@ -1,0 +1,449 @@
+/* ======================================
+   ENHANCED ROMANTIC & CHRISTIAN STYLING
+   ====================================== */
+
+/* Add this to enhance the main styles.css */
+
+/* Hero Section Enhancement */
+.hero-subtitle {
+    font-size: 1.4rem !important;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    color: var(--accent-color);
+    text-transform: uppercase;
+}
+
+/* Gradient text effect */
+.hero-title {
+    background: linear-gradient(135deg, #d9534f 0%, #d4a5a5 50%, #d9534f 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 4.8rem;
+    letter-spacing: -1px;
+}
+
+/* Enhanced message section */
+.message {
+    background: linear-gradient(180deg, rgba(212, 165, 165, 0.05) 0%, rgba(232, 196, 196, 0.05) 100%);
+}
+
+.message-box {
+    text-align: center;
+    font-size: 1.15rem;
+    line-height: 2.2;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.drop-cap {
+    font-size: 4rem;
+    color: var(--accent-color);
+    font-weight: 700;
+    font-family: var(--font-serif);
+    line-height: 0.8;
+    float: left;
+    margin-right: 0.15em;
+    margin-top: 0.05em;
+    text-shadow: 2px 2px 4px rgba(217, 83, 79, 0.1);
+}
+
+.highlight-p {
+    font-family: var(--font-serif);
+    font-size: 2.2rem;
+    color: var(--accent-color);
+    font-weight: 700;
+    margin: 1.5rem 0;
+    line-height: 1.4;
+    text-shadow: 0 2px 8px rgba(217, 83, 79, 0.15);
+}
+
+/* Recognition cards with religious icons */
+.recognition-card {
+    border-top: 4px solid var(--accent-color);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+}
+
+.recognition-card::first-line {
+    font-weight: 700;
+}
+
+.recognition-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 60px rgba(217, 83, 79, 0.2);
+    border-top-width: 6px;
+}
+
+.card-header {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--accent-color), var(--primary-color));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 8px 25px rgba(217, 83, 79, 0.3);
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        box-shadow: 0 8px 25px rgba(217, 83, 79, 0.3);
+    }
+    50% {
+        box-shadow: 0 12px 35px rgba(217, 83, 79, 0.5);
+    }
+}
+
+.card-icon {
+    font-size: 2.8rem;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.recognition-card h3 {
+    color: var(--accent-color);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Vision section styling */
+.vision-item {
+    border-left: 5px solid var(--accent-color);
+    background: linear-gradient(90deg, rgba(217, 83, 79, 0.02) 0%, transparent 100%);
+    padding: 3rem 2.5rem;
+    border-radius: 8px;
+    transition: all 0.4s ease;
+}
+
+.vision-item:hover {
+    transform: translateX(15px);
+    box-shadow: 0 15px 50px rgba(217, 83, 79, 0.15);
+    border-left-width: 7px;
+}
+
+.vision-item h3 {
+    color: var(--accent-color);
+    font-size: 1.6rem;
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+}
+
+.vision-item p {
+    font-size: 1.05rem;
+    color: #544;
+    line-height: 1.9;
+}
+
+/* Promise section - emotional impact */
+.promise {
+    background: linear-gradient(135deg, rgba(217, 83, 79, 0.05) 0%, rgba(212, 165, 165, 0.05) 100%);
+}
+
+.promise-item {
+    border: 2px solid rgba(217, 83, 79, 0.1);
+    background: white;
+    transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+}
+
+.promise-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, var(--accent-color), var(--primary-color));
+}
+
+.promise-item::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(217, 83, 79, 0.03) 0%, transparent 100%);
+    pointer-events: none;
+}
+
+.promise-item:hover {
+    transform: translateY(-20px) scale(1.02);
+    box-shadow: 0 25px 60px rgba(217, 83, 79, 0.25);
+    border-color: var(--accent-color);
+}
+
+.promise-number {
+    font-family: var(--font-serif);
+    font-size: 3.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--accent-color), var(--primary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1.5rem;
+    line-height: 1;
+}
+
+.promise-item h3 {
+    color: var(--accent-color);
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: 0.5px;
+}
+
+.promise-item p {
+    color: #544;
+    line-height: 1.95;
+    font-size: 1.05rem;
+}
+
+/* Closing section - emotional crescendo */
+.closing {
+    background: linear-gradient(180deg, rgba(217, 83, 79, 0.08) 0%, rgba(212, 165, 165, 0.08) 100%);
+    position: relative;
+    padding: 10rem 2rem;
+}
+
+.closing-title {
+    font-family: var(--font-serif);
+    font-size: 3.5rem;
+    background: linear-gradient(135deg, var(--accent-color), var(--primary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.attributes {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+}
+
+.attribute {
+    padding: 1.8rem 1.2rem;
+    background: linear-gradient(135deg, var(--white) 0%, rgba(255, 255, 255, 0.9) 100%);
+    border: 2px solid var(--accent-color);
+    border-radius: 12px;
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    color: var(--accent-color);
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(217, 83, 79, 0.15);
+    transition: all 0.4s ease;
+    letter-spacing: 0.5px;
+}
+
+.attribute:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 50px rgba(217, 83, 79, 0.3);
+    background: linear-gradient(135deg, var(--accent-color), var(--primary-color));
+    color: white;
+    border-color: transparent;
+}
+
+.closing-message {
+    font-size: 1.4rem;
+    color: var(--accent-color);
+    font-style: italic;
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+    font-family: var(--font-serif);
+    letter-spacing: 0.5px;
+    line-height: 1.8;
+}
+
+.heart-animation {
+    font-size: 5rem;
+    animation: heartbeat-enhanced 1.5s ease-in-out infinite;
+    filter: drop-shadow(0 4px 8px rgba(217, 83, 79, 0.3));
+}
+
+@keyframes heartbeat-enhanced {
+    0%, 100% { 
+        transform: scale(1);
+        filter: drop-shadow(0 4px 8px rgba(217, 83, 79, 0.3));
+    }
+    25% { 
+        transform: scale(1.1);
+        filter: drop-shadow(0 6px 12px rgba(217, 83, 79, 0.4));
+    }
+    50% { 
+        transform: scale(1.2);
+        filter: drop-shadow(0 8px 16px rgba(217, 83, 79, 0.5));
+    }
+    75% { 
+        transform: scale(1.1);
+        filter: drop-shadow(0 6px 12px rgba(217, 83, 79, 0.4));
+    }
+}
+
+/* Story section enhancement */
+.story-text {
+    line-height: 2.2;
+}
+
+.story-text p {
+    margin-bottom: 2rem;
+    color: #544;
+    font-weight: 500;
+}
+
+.emphasis {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--accent-color);
+    font-weight: 700;
+}
+
+/* CTA Button enhancement */
+.cta-button {
+    background: linear-gradient(135deg, var(--accent-color), #c2453f);
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    box-shadow: 0 10px 30px rgba(217, 83, 79, 0.3);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    transition: left 0.3s ease;
+}
+
+.cta-button:hover::before {
+    left: 100%;
+}
+
+.cta-button:hover {
+    background: linear-gradient(135deg, #c2453f, var(--accent-color));
+    transform: translateY(-5px);
+    box-shadow: 0 15px 45px rgba(217, 83, 79, 0.4);
+}
+
+/* Gallery image border effect */
+.gallery-item {
+    border: 3px solid rgba(217, 83, 79, 0.1);
+}
+
+.gallery-item:hover {
+    border-color: var(--accent-color);
+}
+
+/* Section titles enhancement */
+.section-title::after {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--accent-color), var(--primary-color));
+    box-shadow: 0 4px 12px rgba(217, 83, 79, 0.2);
+}
+
+/* Message divider */
+.message-divider {
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--accent-color), var(--primary-color));
+    box-shadow: 0 4px 12px rgba(217, 83, 79, 0.2);
+}
+
+/* Footer with Christian message */
+.footer {
+    background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%);
+    border-top: 4px solid var(--accent-color);
+}
+
+.footer p {
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.footer-links a {
+    color: var(--accent-color);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--white);
+    text-decoration: none;
+    transform: scale(1.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.8rem;
+    }
+
+    .closing-title {
+        font-size: 2.2rem;
+    }
+
+    .drop-cap {
+        font-size: 3rem;
+    }
+
+    .highlight-p {
+        font-size: 1.6rem;
+    }
+
+    .card-header {
+        width: 70px;
+        height: 70px;
+    }
+
+    .card-icon {
+        font-size: 2.2rem;
+    }
+
+    .heart-animation {
+        font-size: 4rem;
+    }
+
+    .closing-message {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .closing-title {
+        font-size: 1.6rem;
+    }
+
+    .closing-message {
+        font-size: 1.1rem;
+    }
+
+    .promise-number {
+        font-size: 2.2rem;
+    }
+
+    .attribute {
+        padding: 1.2rem 0.8rem;
+        font-size: 1rem;
+    }
+}
